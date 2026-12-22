@@ -1,0 +1,11 @@
+CAJACONTROL POS - PROTOTIPO V1
+
+1. Abre index.html en Chrome o en otro navegador moderno.
+2. Ingresa el nombre del responsable y pulsa Abrir caja.
+3. Registra ventas por medio de pago y movimientos.
+4. En Corte registra el retiro al propietario. El detalle de denominaciones es opcional, pero si lo completas debe coincidir con el monto retirado.
+5. En Cierre cuenta el efectivo físico, ingresa el retiro final y cierra la jornada. El sistema prepara $30.000 para la siguiente apertura.
+6. En Historial puedes revisar jornadas y descargar un respaldo JSON.
+
+IMPORTANTE:
+Este prototipo guarda datos únicamente en el almacenamiento local del navegador/dispositivo. No sincroniza entre teléfonos, no tiene autenticación real multiusuario ni respaldo automático en la nube. No utilizar todavía como sistema contable definitivo. La siguiente etapa es conectar Supabase, configurar usuarios y permisos, y validar el flujo en el negocio.
